@@ -7,4 +7,4 @@ Python developer from Ukraine. I build full-stack web apps and integrate LLMs in
 
 **Stack:** Python · FastAPI · SQLAlchemy · PostgreSQL · React · TypeScript · Docker · LLM APIs · RAG · n8n · Ollama · Qdrant
 
-🎓 Student at Lviv Polytechnic National University · 💼 open to junior Python / AI roles (remote or Lviv) · [LinkedIn](LINKEDIN_URL)
+🎓 Student at Lviv Polytechnic National University · 💼 open to junior Python / AI roles (remote or Lviv) · [LinkedIn](https://www.linkedin.com/in/ruslan-sykurynets-8704a03a0/)
