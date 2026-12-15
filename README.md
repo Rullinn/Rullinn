@@ -1,12 +1,14 @@
-### Hi, I'm Ruslan 👋
+# Ruslan Sykurynets
 
-Python developer from Ukraine. I build full-stack web apps and integrate LLMs into real products — with the rule that **AI understands text, code handles the money**.
+Python developer, final-year student at Lviv Polytechnic. Looking for a junior Python / AI role.
 
-- 🔧 **SYKR** — [sykr.com.ua](https://sykr.com.ua): service platform for an electricians' team. FastAPI, PostgreSQL, React + TypeScript, Docker. AI turns a client's free-text description into a priced estimate; 4 LLMs compared on a 26-case eval set. → [case study](https://github.com/Rullinn/sykr-platform)
-- 🤖 **Clinic AI assistant** — RAG agent in n8n with local embeddings (bge-m3), Qdrant and a local LLM, plus Telegram / MongoDB / Google Calendar automations. → [repo](https://github.com/Rullinn/clinic-ai-automation-n8n)
+Most of my time goes into **SYKR**, a platform I'm building for a team of electricians in Uzhhorod. Clients leave requests on [sykr.com.ua](https://sykr.com.ua), the team handles them in an admin panel. The interesting part was getting an LLM to turn "replace the wiring in two rooms" into catalog items without letting it anywhere near the prices. [How it works](https://github.com/Rullinn/sykr-platform).
 
-- 🧠 **GenAI labs** — six notebooks from my deep dive into neural networks: a transformer from scratch in PyTorch, vLLM serving, RAG with LangChain + Chroma, Stable Diffusion, LLaVA and CrewAI agents. → [repo](https://github.com/Rullinn/genai-labs)
+Other things here:
 
-**Stack:** Python · FastAPI · SQLAlchemy · PostgreSQL · React · TypeScript · Docker · LLM APIs · RAG · n8n · Ollama · Qdrant
+- [clinic-ai-automation-n8n](https://github.com/Rullinn/clinic-ai-automation-n8n): n8n workflows for a made-up clinic, including a RAG bot that answers from the clinic's own documents using local models.
+- [genai-labs](https://github.com/Rullinn/genai-labs): notebooks from learning how neural networks work: a transformer from scratch, vLLM, Stable Diffusion, LLaVA, CrewAI.
 
-🎓 Student at Lviv Polytechnic National University · 💼 open to junior Python / AI roles (remote or Lviv) · [LinkedIn](https://www.linkedin.com/in/ruslan-sykurynets-8704a03a0/)
+Mostly Python (FastAPI, SQLAlchemy, PostgreSQL), some React + TypeScript, Docker for everything.
+
+[LinkedIn](https://www.linkedin.com/in/ruslan-sykurynets-8704a03a0/)
